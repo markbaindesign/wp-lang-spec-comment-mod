@@ -3,7 +3,7 @@ Contributors: markcbain
 Donate link: https://bain.design/
 Tags: wpml, multilingual, comment moderation, comments, translation
 Requires at least: 4.6
-Tested up to: 7.0.1
+Tested up to: 7.2
 Stable tag: 1.2.2
 Requires PHP: 7.4
 License: GPLv2 or later
