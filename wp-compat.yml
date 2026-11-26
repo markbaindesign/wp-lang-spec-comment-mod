@@ -1,0 +1,5 @@
+# Read by the studio's wp-compat tool. Paths are relative to this file.
+slug: wplscm
+wporg_slug: language-specific-comment-moderation
+source: public_html/wp-content/plugins/wplscm
+test_workflow: .github/workflows/test.yml
